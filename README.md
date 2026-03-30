@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍳 Cursos de Cocina - Plataforma LMS
 
-## Getting Started
+> [!IMPORTANT]
+> **ESTADO DEL PROYECTO: EN PAUSA**
+> Este proyecto se encuentra temporalmente en pausa por motivos de presupuesto. El código refleja un estado funcional y avanzado de la plataforma, listo para ser retomado en el futuro.
 
-First, run the development server:
+## 🚀 Sobre el Proyecto
+Esta es una plataforma de gestión de aprendizaje (LMS) diseñada específicamente para la enseñanza de gastronomía. Permite a los instructores subir cursos, gestionar alumnos y procesar pagos de manera automatizada.
 
+### ✨ Funcionalidades Implementadas
+- **Sistema de Cursos:** Reproductor de video optimizado con soporte para módulos y lecciones.
+- **Pagos Integrados:** Conexión con **Mercado Pago** para la venta de cursos.
+- **Panel Administrativo:** Gestión completa de alumnos, ventas y contenido.
+- **Notificaciones WhatsApp:** Sistema automatizado de avisos (Bridge) para comunicación con alumnos.
+- **PWA (Progressive Web App):** La plataforma es instalable en dispositivos móviles y funciona offline.
+- **Autenticación:** Sistema seguro con **Supabase** (Google OAuth y Email).
+
+## 🛠️ Tecnologías Utilizadas
+- **Framework:** Next.js 15+ (App Router)
+- **Estilos:** Tailwind CSS 4 & Shadcn UI
+- **Base de Datos & Auth:** Supabase (PostgreSQL)
+- **Pagos:** Mercado Pago API
+- **Infraestructura:** Vercel
+
+---
+
+## 🏗️ Cómo retomar el proyecto (Guía para el futuro)
+
+### 1. Requisitos Previos
+- Node.js instalado.
+- Cuenta en Supabase (DB y variables de entorno).
+- Cuenta en Mercado Pago (Credenciales de prueba/producción).
+
+### 2. Instalación
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Variables de Entorno
+Copia el archivo `.env.local.example` a `.env.local` y completa las credenciales de Supabase y Mercado Pago.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 4. Modo Desarrollo
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*Desarrollado con ❤️ para transformar la enseñanza gastronómica.*
